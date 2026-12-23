@@ -1,0 +1,864 @@
+{
+ "umaid-bhawan-palace-gardens": {
+  "src": "/images/umaid-bhawan-palace-gardens.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#baa98f",
+  "alt": "Umaid Bhawan Palace, Jodhpur, seen across its gardens",
+  "kind": "photo",
+  "by": "Ankit Gupta",
+  "from": "https://www.pexels.com/photo/2491830/",
+  "lic": "Pexels licence"
+ },
+ "speckled-granite-kitchen-counter": {
+  "src": "/images/speckled-granite-kitchen-counter.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#b0a4a4",
+  "alt": "Kitchen counter in light speckled granite with a sink cut-out",
+  "kind": "photo",
+  "by": "Curtis Adams",
+  "from": "https://www.pexels.com/photo/4119847/",
+  "lic": "Pexels licence"
+ },
+ "nahargarh-fort-gateway": {
+  "src": "/images/nahargarh-fort-gateway.webp",
+  "w": 1493,
+  "h": 2000,
+  "bg": "#402d26",
+  "alt": "Pointed stone gateway framing the courtyard of Nahargarh Fort, Jaipur",
+  "kind": "photo",
+  "by": "Anirudh Kashyap",
+  "from": "https://www.pexels.com/photo/4511743/",
+  "lic": "Pexels licence"
+ },
+ "jodhpur-sandstone-temple-interior": {
+  "src": "/images/jodhpur-sandstone-temple-interior.webp",
+  "w": 1333,
+  "h": 2000,
+  "bg": "#382c2c",
+  "alt": "Carved sandstone pillars and balcony inside a Hindu temple in Jodhpur",
+  "kind": "photo",
+  "by": "Anirudh Kashyap",
+  "from": "https://www.pexels.com/photo/4512043/",
+  "lic": "Pexels licence"
+ },
+ "pale-granite-texture": {
+  "src": "/images/pale-granite-texture.webp",
+  "w": 1333,
+  "h": 2000,
+  "bg": "#d6d3d2",
+  "alt": "Pale granite with fine warm and grey flecks",
+  "kind": "photo",
+  "by": "kaboompics",
+  "from": "https://www.pexels.com/photo/4705819/",
+  "lic": "Pexels licence"
+ },
+ "rangili-mahal-temple-barsana": {
+  "src": "/images/rangili-mahal-temple-barsana.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#dcc1b1",
+  "alt": "Rangili Mahal Temple in Barsana, a finely carved warm-toned stone mandir",
+  "kind": "photo",
+  "by": "Manish Sharma",
+  "from": "https://www.pexels.com/photo/5413600/",
+  "lic": "Pexels licence"
+ },
+ "stone-slab-warehouse": {
+  "src": "/images/stone-slab-warehouse.webp",
+  "w": 2000,
+  "h": 1335,
+  "bg": "#7a8780",
+  "alt": "Warehouse floor lined with bundles of natural stone slabs",
+  "kind": "photo",
+  "by": "Squarefeet Marble",
+  "from": "https://www.pexels.com/photo/5827062/",
+  "lic": "Pexels licence"
+ },
+ "hammer-and-chisel-stone-carving": {
+  "src": "/images/hammer-and-chisel-stone-carving.webp",
+  "w": 2000,
+  "h": 1500,
+  "bg": "#948e89",
+  "alt": "Hands carving stone with a hammer and chisel",
+  "kind": "photo",
+  "by": "Manisha Savla",
+  "from": "https://www.pexels.com/photo/6242546/",
+  "lic": "Pexels licence"
+ },
+ "white-granite-dark-speckles-texture": {
+  "src": "/images/white-granite-dark-speckles-texture.webp",
+  "w": 1125,
+  "h": 2000,
+  "bg": "#dfd8c8",
+  "alt": "Off-white granite-type surface with scattered black and grey minerals",
+  "kind": "photo",
+  "by": "Artem Podrez",
+  "from": "https://www.pexels.com/photo/7232657/",
+  "lic": "Pexels licence"
+ },
+ "black-and-white-granite-texture": {
+  "src": "/images/black-and-white-granite-texture.webp",
+  "w": 1333,
+  "h": 2000,
+  "bg": "#6c675e",
+  "alt": "Coarse black and pale grey mineral pattern in granite",
+  "kind": "photo",
+  "by": "Eva Bronzini",
+  "from": "https://www.pexels.com/photo/7599546/",
+  "lic": "Pexels licence"
+ },
+ "carved-sandstone-gate-jaisalmer": {
+  "src": "/images/carved-sandstone-gate-jaisalmer.webp",
+  "w": 1129,
+  "h": 2000,
+  "bg": "#796e62",
+  "alt": "Carved stone gateway with a studded door and small wicket gate in Jaisalmer",
+  "kind": "photo",
+  "by": "Yushmita S",
+  "from": "https://www.pexels.com/photo/10437344/",
+  "lic": "Pexels licence"
+ },
+ "gopinath-temple-bhangarh": {
+  "src": "/images/gopinath-temple-bhangarh.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#97938e",
+  "alt": "Gopinath Temple at Bhangarh, Rajasthan, with stone steps, pillared porch and shikhara",
+  "kind": "photo",
+  "by": "Kirandeep Singh Walia",
+  "from": "https://www.pexels.com/photo/10596860/",
+  "lic": "Pexels licence"
+ },
+ "dark-grey-granite-kitchen-island": {
+  "src": "/images/dark-grey-granite-kitchen-island.webp",
+  "w": 2000,
+  "h": 1334,
+  "bg": "#a69e97",
+  "alt": "Kitchen island with a polished dark grey granite top",
+  "kind": "photo",
+  "by": "Curtis Adams",
+  "from": "https://www.pexels.com/photo/10827398/",
+  "lic": "Pexels licence"
+ },
+ "belur-lathe-turned-columns": {
+  "src": "/images/belur-lathe-turned-columns.webp",
+  "w": 1333,
+  "h": 2000,
+  "bg": "#6e6863",
+  "alt": "Dark, lathe-turned stone columns at Belur Temple, Karnataka",
+  "kind": "photo",
+  "by": "Pause the Moment",
+  "from": "https://www.pexels.com/photo/11669683/",
+  "lic": "Pexels licence"
+ },
+ "grey-granite-texture": {
+  "src": "/images/grey-granite-texture.webp",
+  "w": 2000,
+  "h": 1500,
+  "bg": "#8b8985",
+  "alt": "Even salt-and-pepper texture of natural grey granite",
+  "kind": "photo",
+  "by": "Engin Akyurt",
+  "from": "https://www.pexels.com/photo/12106844/",
+  "lic": "Pexels licence"
+ },
+ "textured-granite-steps": {
+  "src": "/images/textured-granite-steps.webp",
+  "w": 1359,
+  "h": 2000,
+  "bg": "#7f7f7f",
+  "alt": "Straight flight of textured granite steps",
+  "kind": "photo",
+  "by": "Damir K",
+  "from": "https://www.pexels.com/photo/13967731/",
+  "lic": "Pexels licence"
+ },
+ "cream-sandstone-cleft-texture": {
+  "src": "/images/cream-sandstone-cleft-texture.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#9b9187",
+  "alt": "Cream sandstone with a layered natural cleft surface",
+  "kind": "photo",
+  "by": "Christian Hembert",
+  "from": "https://www.pexels.com/photo/15079523/",
+  "lic": "Pexels licence"
+ },
+ "white-granite-bathroom-counter": {
+  "src": "/images/white-granite-bathroom-counter.webp",
+  "w": 2000,
+  "h": 1334,
+  "bg": "#a7a296",
+  "alt": "Bathroom counter in white and grey natural granite",
+  "kind": "photo",
+  "by": "Curtis Adams",
+  "from": "https://www.pexels.com/photo/15824946/",
+  "lic": "Pexels licence"
+ },
+ "granite-steps-in-sunlight": {
+  "src": "/images/granite-steps-in-sunlight.webp",
+  "w": 1333,
+  "h": 2000,
+  "bg": "#6d7579",
+  "alt": "Broad granite steps crossed by sunlight and shadow",
+  "kind": "photo",
+  "by": "Wendy Wei",
+  "from": "https://www.pexels.com/photo/16121427/",
+  "lic": "Pexels licence"
+ },
+ "jaisalmer-temple-carving": {
+  "src": "/images/jaisalmer-temple-carving.webp",
+  "w": 1333,
+  "h": 2000,
+  "bg": "#a67246",
+  "alt": "Deeply carved stone figures and mouldings on a temple in Jaisalmer",
+  "kind": "photo",
+  "by": "AXP Photography",
+  "from": "https://www.pexels.com/photo/16738848/",
+  "lic": "Pexels licence"
+ },
+ "jaisalmer-haveli-front": {
+  "src": "/images/jaisalmer-haveli-front.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#b38552",
+  "alt": "Golden stone haveli front with projecting jharokhas in Rajasthan",
+  "kind": "photo",
+  "by": "AXP Photography",
+  "from": "https://www.pexels.com/photo/19160074/",
+  "lic": "Pexels licence"
+ },
+ "banded-buff-sandstone-texture": {
+  "src": "/images/banded-buff-sandstone-texture.webp",
+  "w": 1282,
+  "h": 2000,
+  "bg": "#9f8062",
+  "alt": "Buff sandstone with fine natural bedding lines",
+  "kind": "photo",
+  "by": "Alfo Medeiros",
+  "from": "https://www.pexels.com/photo/19371407/",
+  "lic": "Pexels licence"
+ },
+ "red-orange-sandstone-texture": {
+  "src": "/images/red-orange-sandstone-texture.webp",
+  "w": 2000,
+  "h": 1331,
+  "bg": "#a3583d",
+  "alt": "Red and orange sandstone with flowing iron-oxide bands",
+  "kind": "photo",
+  "by": "Alfo Medeiros",
+  "from": "https://www.pexels.com/photo/20512533/",
+  "lic": "Pexels licence"
+ },
+ "temple-doorway-with-carved-pillars": {
+  "src": "/images/temple-doorway-with-carved-pillars.webp",
+  "w": 2000,
+  "h": 1409,
+  "bg": "#856c60",
+  "alt": "Temple entrance in Rajasthan with two carved pillars and an ornate stone door frame",
+  "kind": "photo",
+  "by": "Hemant Singh Chauhan",
+  "from": "https://www.pexels.com/photo/26582100/",
+  "lic": "Pexels licence"
+ },
+ "stonemason-chiselling-red-stone": {
+  "src": "/images/stonemason-chiselling-red-stone.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#9f7f73",
+  "alt": "Stonemason in a green turban dressing red stone slabs with a hammer and chisel",
+  "kind": "photo",
+  "by": "Miguel Cuenca",
+  "from": "https://www.pexels.com/photo/29471224/",
+  "lic": "Pexels licence"
+ },
+ "stone-slabs-on-racks": {
+  "src": "/images/stone-slabs-on-racks.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#b6b3b9",
+  "alt": "Stone slabs standing on racks in a fabrication workshop",
+  "kind": "photo",
+  "by": "Deane Bayas",
+  "from": "https://www.pexels.com/photo/30112371/",
+  "lic": "Pexels licence"
+ },
+ "bridge-saw-cutting-stone-slab": {
+  "src": "/images/bridge-saw-cutting-stone-slab.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#a49f9f",
+  "alt": "Bridge saw positioned over a stone slab in a fabrication workshop",
+  "kind": "photo",
+  "by": "Deane Bayas",
+  "from": "https://www.pexels.com/photo/30112373/",
+  "lic": "Pexels licence"
+ },
+ "stone-cutting-gantry-machine": {
+  "src": "/images/stone-cutting-gantry-machine.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#787675",
+  "alt": "Large gantry machine for cutting stone in a factory",
+  "kind": "photo",
+  "by": "Deane Bayas",
+  "from": "https://www.pexels.com/photo/30112375/",
+  "lic": "Pexels licence"
+ },
+ "patan-carved-stone-pillars": {
+  "src": "/images/patan-carved-stone-pillars.webp",
+  "w": 1297,
+  "h": 2000,
+  "bg": "#7d6d5c",
+  "alt": "Carved stone pillars and wall panels in Patan, Gujarat",
+  "kind": "photo",
+  "by": "Rutvik Shimpi",
+  "from": "https://www.pexels.com/photo/30199251/",
+  "lic": "Pexels licence"
+ },
+ "umaid-bhawan-palace-dome": {
+  "src": "/images/umaid-bhawan-palace-dome.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#8f7b86",
+  "alt": "Umaid Bhawan Palace in Jodhpur, its central dome and towers built in pink-buff Chittar sandstone",
+  "kind": "photo",
+  "by": "Ethan Sarkar",
+  "from": "https://www.pexels.com/photo/31654971/",
+  "lic": "Pexels licence"
+ },
+ "jodhpur-stone-jali-window": {
+  "src": "/images/jodhpur-stone-jali-window.webp",
+  "w": 1500,
+  "h": 2000,
+  "bg": "#a88467",
+  "alt": "Small carved stone window with a pierced jali in a coursed Jodhpur wall",
+  "kind": "photo",
+  "by": "Saksham Soni",
+  "from": "https://www.pexels.com/photo/31701579/",
+  "lic": "Pexels licence"
+ },
+ "jodhpur-carved-stone-doorway": {
+  "src": "/images/jodhpur-carved-stone-doorway.webp",
+  "w": 1500,
+  "h": 2000,
+  "bg": "#7b5d45",
+  "alt": "Old carved stone doorway with an arched timber door in Jodhpur",
+  "kind": "photo",
+  "by": "Saksham Soni",
+  "from": "https://www.pexels.com/photo/31701616/",
+  "lic": "Pexels licence"
+ },
+ "red-sandstone-shikhara-temple": {
+  "src": "/images/red-sandstone-shikhara-temple.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#82738a",
+  "alt": "Red sandstone temple with tall shikharas against a clear sky",
+  "kind": "photo",
+  "by": "Ethan Sarkar",
+  "from": "https://www.pexels.com/photo/32851834/",
+  "lic": "Pexels licence"
+ },
+ "jaisalmer-palace-elevation": {
+  "src": "/images/jaisalmer-palace-elevation.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#947043",
+  "alt": "Symmetrical stone elevation with arcades and jharokhas in Jaisalmer",
+  "kind": "photo",
+  "by": "Abhishek Navlakha",
+  "from": "https://www.pexels.com/photo/33667484/",
+  "lic": "Pexels licence"
+ },
+ "jaisalmer-carved-arch-door-frame": {
+  "src": "/images/jaisalmer-carved-arch-door-frame.webp",
+  "w": 1333,
+  "h": 2000,
+  "bg": "#837568",
+  "alt": "Pale stone door frame carved with a floral border and cusped arch in Jaisalmer",
+  "kind": "photo",
+  "by": "Abhishek Navlakha",
+  "from": "https://www.pexels.com/photo/33726342/",
+  "lic": "Pexels licence"
+ },
+ "artisan-shaping-stone-with-power-tool": {
+  "src": "/images/artisan-shaping-stone-with-power-tool.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#b5bab4",
+  "alt": "Artisan shaping a stone block with a power tool in an Indian carving yard",
+  "kind": "photo",
+  "by": "Gowtham AGM",
+  "from": "https://www.pexels.com/photo/33753644/",
+  "lic": "Pexels licence"
+ },
+ "hand-carving-fine-stone-detail": {
+  "src": "/images/hand-carving-fine-stone-detail.webp",
+  "w": 1333,
+  "h": 2000,
+  "bg": "#625752",
+  "alt": "Close view of an artisan's hand cutting a fine line into stone",
+  "kind": "photo",
+  "by": "Gowtham AGM",
+  "from": "https://www.pexels.com/photo/33753658/",
+  "lic": "Pexels licence"
+ },
+ "jaisalmer-plain-stone-doorway": {
+  "src": "/images/jaisalmer-plain-stone-doorway.webp",
+  "w": 1333,
+  "h": 2000,
+  "bg": "#705341",
+  "alt": "Simple moulded stone doorway with step and timber door in Jaisalmer",
+  "kind": "photo",
+  "by": "Ayush Sinha",
+  "from": "https://www.pexels.com/photo/33823943/",
+  "lic": "Pexels licence"
+ },
+ "coarse-granite-crystals-texture": {
+  "src": "/images/coarse-granite-crystals-texture.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#868686",
+  "alt": "Close view of interlocking light and dark crystals in granite",
+  "kind": "photo",
+  "by": "Patrick",
+  "from": "https://www.pexels.com/photo/33962544/",
+  "lic": "Pexels licence"
+ },
+ "temple-pillar-colonnade": {
+  "src": "/images/temple-pillar-colonnade.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#8c7b71",
+  "alt": "Long row of carved stone pillars along an ancient Indian temple",
+  "kind": "photo",
+  "by": "Neeraj Mohan",
+  "from": "https://www.pexels.com/photo/35978529/",
+  "lic": "Pexels licence"
+ },
+ "mehrangarh-fort-palace-front": {
+  "src": "/images/mehrangarh-fort-palace-front.webp",
+  "w": 1500,
+  "h": 2000,
+  "bg": "#a48776",
+  "alt": "Stacked jharokha windows on the palace front of Mehrangarh Fort, Jodhpur",
+  "kind": "photo",
+  "by": "Manish Jangid",
+  "from": "https://www.pexels.com/photo/36470448/",
+  "lic": "Pexels licence"
+ },
+ "pink-stone-lattice-window": {
+  "src": "/images/pink-stone-lattice-window.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#a07b6f",
+  "alt": "Pink stone façade with lattice windows, floral borders and a small balcony opening",
+  "kind": "photo",
+  "by": "pierre matile",
+  "from": "https://www.pexels.com/photo/36795124/",
+  "lic": "Pexels licence"
+ },
+ "red-sandstone-jharokha-facade": {
+  "src": "/images/red-sandstone-jharokha-facade.webp",
+  "w": 1332,
+  "h": 2000,
+  "bg": "#8d695c",
+  "alt": "Rows of red sandstone jharokha windows on an Indian haveli",
+  "kind": "photo",
+  "by": "pierre matile",
+  "from": "https://www.pexels.com/photo/36818394/",
+  "lic": "Pexels licence"
+ },
+ "jodhpur-fort-stone-pavilion": {
+  "src": "/images/jodhpur-fort-stone-pavilion.webp",
+  "w": 1335,
+  "h": 2000,
+  "bg": "#4b4535",
+  "alt": "Small domed stone pavilion with slender pillars at the fort in Jodhpur",
+  "kind": "photo",
+  "by": "Ishan Sharma",
+  "from": "https://www.pexels.com/photo/37350601/",
+  "lic": "Pexels licence"
+ },
+ "mehrangarh-fort-ramparts": {
+  "src": "/images/mehrangarh-fort-ramparts.webp",
+  "w": 2000,
+  "h": 1250,
+  "bg": "#635e52",
+  "alt": "Mehrangarh Fort palaces rising above their ramparts in Jodhpur",
+  "kind": "photo",
+  "by": "Ishan Sharma",
+  "from": "https://www.pexels.com/photo/37350602/",
+  "lic": "Pexels licence"
+ },
+ "jodhpur-carved-courtyard-facade": {
+  "src": "/images/jodhpur-carved-courtyard-facade.webp",
+  "w": 2000,
+  "h": 1250,
+  "bg": "#463d2e",
+  "alt": "Carved sandstone balconies and lattice windows in a Jodhpur courtyard",
+  "kind": "photo",
+  "by": "Ishan Sharma",
+  "from": "https://www.pexels.com/photo/37350613/",
+  "lic": "Pexels licence"
+ },
+ "mehrangarh-hanging-balconies": {
+  "src": "/images/mehrangarh-hanging-balconies.webp",
+  "w": 1335,
+  "h": 2000,
+  "bg": "#4c473b",
+  "alt": "Hanging sandstone balconies on a courtyard façade of Mehrangarh Fort",
+  "kind": "photo",
+  "by": "Ishan Sharma",
+  "from": "https://www.pexels.com/photo/37350617/",
+  "lic": "Pexels licence"
+ },
+ "mehrangarh-latticed-wall": {
+  "src": "/images/mehrangarh-latticed-wall.webp",
+  "w": 1335,
+  "h": 2000,
+  "bg": "#65523b",
+  "alt": "Latticework and carved sandstone wall at Mehrangarh Fort, Jodhpur",
+  "kind": "photo",
+  "by": "Ishan Sharma",
+  "from": "https://www.pexels.com/photo/37350619/",
+  "lic": "Pexels licence"
+ },
+ "mehrangarh-carved-window-bay": {
+  "src": "/images/mehrangarh-carved-window-bay.webp",
+  "w": 1335,
+  "h": 2000,
+  "bg": "#604d38",
+  "alt": "Carved sandstone window bay with pierced jali on a Jodhpur palace",
+  "kind": "photo",
+  "by": "Ishan Sharma",
+  "from": "https://www.pexels.com/photo/37350623/",
+  "lic": "Pexels licence"
+ },
+ "granite-quarry-floor": {
+  "src": "/images/granite-quarry-floor.webp",
+  "w": 2000,
+  "h": 1498,
+  "bg": "#7c7464",
+  "alt": "Granite quarry floor with an excavator and extracted blocks",
+  "kind": "photo",
+  "by": "Sumant Sagar",
+  "from": "https://www.pexels.com/photo/39259830/",
+  "lic": "Pexels licence"
+ },
+ "granite-quarry-face": {
+  "src": "/images/granite-quarry-face.webp",
+  "w": 2000,
+  "h": 1498,
+  "bg": "#8b7c64",
+  "alt": "Sunlit granite quarry face showing the cut benches",
+  "kind": "photo",
+  "by": "Sumant Sagar",
+  "from": "https://www.pexels.com/photo/39259831/",
+  "lic": "Pexels licence"
+ },
+ "raw-quarried-stone-blocks": {
+  "src": "/images/raw-quarried-stone-blocks.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#84827e",
+  "alt": "Raw quarried stone blocks at a quarry in Rajsamand, Rajasthan",
+  "kind": "photo",
+  "by": "Susheel Parihar",
+  "from": "https://www.pexels.com/photo/39647970/",
+  "lic": "Pexels licence"
+ },
+ "worker-sorting-stone-pieces": {
+  "src": "/images/worker-sorting-stone-pieces.webp",
+  "w": 2000,
+  "h": 1299,
+  "bg": "#a69572",
+  "alt": "Worker sorting and stacking cut stone pieces in a covered yard",
+  "kind": "photo",
+  "by": "Imam Efendi",
+  "from": "https://www.pexels.com/photo/40210478/",
+  "lic": "Pexels licence"
+ },
+ "jaisalmer-carved-balcony": {
+  "src": "/images/jaisalmer-carved-balcony.webp",
+  "w": 1334,
+  "h": 2000,
+  "bg": "#68503d",
+  "alt": "Carved stone balcony on a historic haveli in Jaisalmer",
+  "kind": "photo",
+  "by": "Fahad Puthawala",
+  "from": "https://www.pexels.com/photo/41349263/",
+  "lic": "Pexels licence"
+ },
+ "jaisalmer-courtyard-jharokha": {
+  "src": "/images/jaisalmer-courtyard-jharokha.webp",
+  "w": 2000,
+  "h": 1334,
+  "bg": "#5d432e",
+  "alt": "Sunlit carved jharokha seen from a shaded haveli courtyard",
+  "kind": "photo",
+  "by": "Fahad Puthawala",
+  "from": "https://www.pexels.com/photo/41349264/",
+  "lic": "Pexels licence"
+ },
+ "artisan-carving-floral-stone-panel": {
+  "src": "/images/artisan-carving-floral-stone-panel.webp",
+  "w": 2000,
+  "h": 1126,
+  "bg": "#a08c7e",
+  "alt": "Senior craftsman carving a floral arch panel by hand",
+  "kind": "photo",
+  "by": "Utkarsh Malviya",
+  "from": "https://www.pexels.com/photo/41823203/",
+  "lic": "Pexels licence"
+ },
+ "jodhpur-sandstone-residence": {
+  "src": "/images/jodhpur-sandstone-residence.webp",
+  "w": 2000,
+  "h": 1125,
+  "bg": "#8b7659",
+  "alt": "Two-storey residence clad in Jodhpur sandstone with a carved jharokha, jali screens and a cusped colonnade",
+  "kind": "concept"
+ },
+ "jodhpur-sandstone-residence-jharokha": {
+  "src": "/images/jodhpur-sandstone-residence-jharokha.webp",
+  "w": 1350,
+  "h": 960,
+  "bg": "#ad8b6d",
+  "alt": "Carved jharokha balcony on a plain Jodhpur sandstone wall",
+  "kind": "concept"
+ },
+ "jodhpur-sandstone-residence-colonnade": {
+  "src": "/images/jodhpur-sandstone-residence-colonnade.webp",
+  "w": 1160,
+  "h": 520,
+  "bg": "#8d6b4e",
+  "alt": "Cusped arches and slender pillars forming a sandstone verandah",
+  "kind": "concept"
+ },
+ "stone-chaukhat-carved-jodhpur-sandstone": {
+  "src": "/images/stone-chaukhat-carved-jodhpur-sandstone.webp",
+  "w": 1500,
+  "h": 2000,
+  "bg": "#95745f",
+  "alt": "Complete stone chaukhat in carved Jodhpur sandstone with lintel, jambs, threshold and studded timber door",
+  "kind": "concept"
+ },
+ "stone-chaukhat-lintel-detail": {
+  "src": "/images/stone-chaukhat-lintel-detail.webp",
+  "w": 1300,
+  "h": 760,
+  "bg": "#755643",
+  "alt": "Carved lintel and cornice of a sandstone door frame",
+  "kind": "concept"
+ },
+ "stone-chaukhat-jamb-carving": {
+  "src": "/images/stone-chaukhat-jamb-carving.webp",
+  "w": 960,
+  "h": 1290,
+  "bg": "#a77d65",
+  "alt": "Floral vine carving running down a sandstone door jamb",
+  "kind": "concept"
+ },
+ "stone-chaukhat-threshold": {
+  "src": "/images/stone-chaukhat-threshold.webp",
+  "w": 1640,
+  "h": 520,
+  "bg": "#987e6b",
+  "alt": "Raised stone threshold and step beneath a sandstone door frame",
+  "kind": "concept"
+ },
+ "sandstone-window-frame-with-chhajja": {
+  "src": "/images/sandstone-window-frame-with-chhajja.webp",
+  "w": 1500,
+  "h": 2000,
+  "bg": "#a28065",
+  "alt": "Sandstone window frame with carved border, projecting chhajja and bracketed sill",
+  "kind": "concept"
+ },
+ "sandstone-window-sill-and-border": {
+  "src": "/images/sandstone-window-sill-and-border.webp",
+  "w": 1290,
+  "h": 1050,
+  "bg": "#a07c61",
+  "alt": "Carved sandstone window border meeting a moulded sill and bracket",
+  "kind": "concept"
+ },
+ "sandstone-window-chhajja-detail": {
+  "src": "/images/sandstone-window-chhajja-detail.webp",
+  "w": 1450,
+  "h": 740,
+  "bg": "#99755a",
+  "alt": "Projecting sandstone chhajja above a carved window head",
+  "kind": "concept"
+ },
+ "commercial-sandstone-elevation": {
+  "src": "/images/commercial-sandstone-elevation.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#686065",
+  "alt": "Four-storey commercial building with sandstone fins, jali screens, an arched arcade and a polished black granite plinth",
+  "kind": "concept"
+ },
+ "commercial-sandstone-arcade-detail": {
+  "src": "/images/commercial-sandstone-arcade-detail.webp",
+  "w": 1500,
+  "h": 560,
+  "bg": "#765842",
+  "alt": "Lit ground-floor arcade of a sandstone commercial building at dusk",
+  "kind": "concept"
+ },
+ "commercial-sandstone-fins-detail": {
+  "src": "/images/commercial-sandstone-fins-detail.webp",
+  "w": 1200,
+  "h": 680,
+  "bg": "#71584c",
+  "alt": "Vertical sandstone fins and recessed windows on a commercial façade",
+  "kind": "concept"
+ },
+ "carved-sandstone-entrance-gate": {
+  "src": "/images/carved-sandstone-entrance-gate.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#938374",
+  "alt": "Carved sandstone entrance gate with cusped arch, chhatri domes and iron gates",
+  "kind": "concept"
+ },
+ "sandstone-gate-chhatri-detail": {
+  "src": "/images/sandstone-gate-chhatri-detail.webp",
+  "w": 1150,
+  "h": 640,
+  "bg": "#b9b3b0",
+  "alt": "Small chhatri domes crowning a sandstone gateway",
+  "kind": "concept"
+ },
+ "sandstone-gate-pillar-detail": {
+  "src": "/images/sandstone-gate-pillar-detail.webp",
+  "w": 1100,
+  "h": 900,
+  "bg": "#85624a",
+  "alt": "Carved gate pillar and base beside a coursed sandstone boundary wall",
+  "kind": "concept"
+ },
+ "cnc-carving-sandstone-relief": {
+  "src": "/images/cnc-carving-sandstone-relief.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#726257",
+  "alt": "CNC spindle cutting a floral relief into a sandstone slab",
+  "kind": "concept"
+ },
+ "cnc-carved-sandstone-relief-detail": {
+  "src": "/images/cnc-carved-sandstone-relief-detail.webp",
+  "w": 1350,
+  "h": 720,
+  "bg": "#bd9a84",
+  "alt": "Close view of a circular floral relief machined into sandstone",
+  "kind": "concept"
+ },
+ "sandstone-door-frame-in-workshop": {
+  "src": "/images/sandstone-door-frame-in-workshop.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#a48b7c",
+  "alt": "Carved sandstone door jambs laid on trestles for checking in a stone workshop",
+  "kind": "concept"
+ },
+ "sandstone-door-frame-tools-detail": {
+  "src": "/images/sandstone-door-frame-tools-detail.webp",
+  "w": 1180,
+  "h": 800,
+  "bg": "#9a8173",
+  "alt": "Chisels, square and tape resting on a carved sandstone jamb",
+  "kind": "concept"
+ },
+ "bijoliya-sandstone-slabs": {
+  "src": "/images/bijoliya-sandstone-slabs.webp",
+  "w": 2000,
+  "h": 1333,
+  "bg": "#7d6b5a",
+  "alt": "Stacks of natural split Bijoliya sandstone slabs in grey-buff, brown and pink",
+  "kind": "render"
+ },
+ "bijoliya-sandstone-slab-edges": {
+  "src": "/images/bijoliya-sandstone-slab-edges.webp",
+  "w": 1200,
+  "h": 810,
+  "bg": "#88735f",
+  "alt": "Hand-dressed edges of Bijoliya sandstone showing brown, pink and greenish-grey layers",
+  "kind": "render"
+ },
+ "bijoliya-sandstone-stacked-layers": {
+  "src": "/images/bijoliya-sandstone-stacked-layers.webp",
+  "w": 1290,
+  "h": 900,
+  "bg": "#5d4f43",
+  "alt": "Stacked Bijoliya sandstone slabs with natural cleft faces",
+  "kind": "render"
+ },
+ "jodhpur-sandstone-coursed-wall": {
+  "src": "/images/jodhpur-sandstone-coursed-wall.webp",
+  "w": 840,
+  "h": 1650,
+  "bg": "#b0886a",
+  "alt": "Coursed Jodhpur sandstone wall in natural pink and buff tones",
+  "kind": "render"
+ },
+ "rajasthan-black-granite-texture": {
+  "src": "/images/rajasthan-black-granite-texture.webp",
+  "w": 2000,
+  "h": 2000,
+  "bg": "#171a16",
+  "alt": "Polished Rajasthan Black granite, deep charcoal with fine pale mineral flecks",
+  "kind": "render"
+ },
+ "rajasthan-black-granite-close-up": {
+  "src": "/images/rajasthan-black-granite-close-up.webp",
+  "w": 930,
+  "h": 930,
+  "bg": "#171815",
+  "alt": "Fine crystalline grain of Rajasthan Black granite at close range",
+  "kind": "render"
+ },
+ "p-white-granite-texture": {
+  "src": "/images/p-white-granite-texture.webp",
+  "w": 2000,
+  "h": 2000,
+  "bg": "#bfc0bb",
+  "alt": "Polished P White granite, pale base with black and grey mineral speckles",
+  "kind": "render"
+ },
+ "p-white-granite-close-up": {
+  "src": "/images/p-white-granite-close-up.webp",
+  "w": 930,
+  "h": 930,
+  "bg": "#c1c2bd",
+  "alt": "Black and grey mineral grains in P White granite at close range",
+  "kind": "render"
+ },
+ "menal-mahanaleshwar-temple": {
+  "src": "/images/menal-mahanaleshwar-temple.webp",
+  "w": 1920,
+  "h": 1440,
+  "bg": "#aaaaa8",
+  "alt": "Sandstone temples of the Mahanal complex at Menal, in the Bijoliya sandstone region",
+  "kind": "photo",
+  "by": "Lectskvc",
+  "from": "https://commons.wikimedia.org/wiki/File:Mahanal_Temple,_Menal,_Rajasthan.jpg",
+  "lic": "CC BY-SA 4.0"
+ },
+ "osian-temple-shikhara": {
+  "src": "/images/osian-temple-shikhara.webp",
+  "w": 1536,
+  "h": 1024,
+  "bg": "#849495",
+  "alt": "Carved sandstone shikhara at the Osian temple complex near Jodhpur",
+  "kind": "photo",
+  "by": "Michael Gunther",
+  "from": "https://commons.wikimedia.org/wiki/File:Osian_17-69.jpg",
+  "lic": "CC BY-SA 4.0"
+ }
+}
